@@ -1,0 +1,28 @@
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: 1.5em;
+}
+
+th, td {
+  border: 1px solid #ccc;
+  padding: 8px 10px;
+  min-height: 1.6em;
+}
+
+th {
+  background-color: #eaf1f3;
+  text-align: left;
+}
+
+h2 {
+  color: #1f4e5f;
+  border-bottom: 2px solid #eaf1f3;
+  padding-bottom: 4px;
+}
+
+.callout-note {
+  border-left: 4px solid #1f4e5f;
+  background-color: #f5f9fa;
+  padding: 0.8em 1.2em;
+}

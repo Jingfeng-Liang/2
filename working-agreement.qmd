@@ -1,0 +1,87 @@
+---
+title: "Team Working Agreement"
+subtitle: "Expectations for Statistical Practice Team Projects"
+format:
+  html:
+    theme: cosmo
+    toc: true
+    toc-location: left
+    number-sections: true
+    embed-resources: true
+    code-tools: false
+    css: styles.css
+---
+
+::: {.callout-note appearance="simple"}
+## Purpose
+
+This document is a working agreement for your team/group to complete together, during the first forum. It sets shared expectations for how you will work, communicate, and handle problems over the course of the project. The GitHub repository that contains this document will be the your team's first Organisation-level "repo".
+:::
+
+::: {.callout-tip appearance="simple"}
+## How to Use This Agreement
+
+Discuss every question as a group and write down your agreed answers (add them below in each section, remove the prompt questions as you go).
+
+:::
+
+## Group Details
+
+| Student name | Student email | Date Agreed |
+|---           |---            |---          |
+| Student 1 |  |  |
+| Student 2 |  |  |
+| Student 3 |  |  |
+| Student 4 |  |  |
+
+## Logistics and Communication
+
+- How often will we meet, and where (in person, online, or both)?
+- What is our primary communication channel (e.g. email)? What response time do we expect from each other?
+- What do we do if someone can't make a meeting — minimum notice required, and how do we catch them up?
+
+## Team Roles
+
+::: {.callout-note appearance="simple"}
+**Contributions:** Every student should contribute to writing, R coding, statistical analysis, results interpretation, etc. It will be important for the in-class test and viva that you are well-rounded at these tasks
+:::
+
+- How will we split work so that every person has opportunities to contribute (and learn) about the different tasks in report writing?
+- How will the repository / version control be managed? Will you use pull requests? Update in turns? Work synchronously and merge?
+- How will the deliverable be checked before submission?
+
+## Standards and Quality
+
+- What is our agreed standard for code (commented, reproducible, tested before merging)?
+- Do we peer-review each other's analysis and writing before it goes into the report, and how?
+
+## Deadlines and Workflow
+
+- What internal deadlines will we set ahead of the real deadline (draft analysis, draft writing, full draft, final read-through)?
+- How far in advance of the deadline do we want the report "done" to allow time for review and revision?
+
+## Contributions
+
+- How will we know if someone is falling behind — what are the warning signs, and who raises it?
+- What is our process if someone isn't contributing: direct conversation first, then instructor involvement at what point?
+- Will contributions solely be tracked with GitHub commits in case this needs to be evidenced later? Should this be supplemented with another document?
+
+## Decision-Making
+
+- When we disagree on an analysis choice (e.g. which model, how to handle missing data), how do we decide — majority vote, deference to whoever has more expertise, or escalate to the instructor?
+- How do we want feedback delivered to each other — directly in the moment, or saved for a check-in?
+
+## Accountability
+
+- What happens if agreements are not being upheld? What is our own internal process before escalating to the teaching team?
+
+## Signatures
+
+*By signing below, each group member confirms they have read, discussed, and agreed to this working contract.*
+
+| # | Name | Date |
+|---|------|------|
+| 1 |  |  |  
+| 2 |  |  |  
+| 3 |  |  |  
+| 4 |  |  |  
